@@ -90,7 +90,7 @@ export const HUD: React.FC<HUDProps> = ({
       </div>
 
       {/* Stats Bar: Energy, Water & Gold */}
-      <div className="dawn-wood-box px-3 py-2 rounded-lg flex items-center justify-between md:justify-end gap-3 flex-1">
+      <div className="dawn-wood-box px-3 py-2 rounded-lg flex items-center justify-between md:justify-end gap-3 flex-1 flex-wrap gap-y-2">
         {/* Energy Meter */}
         <div className="flex items-center gap-1.5">
           <span className="text-amber-800 font-bold text-xs" title="體力">⚡</span>
@@ -127,7 +127,7 @@ export const HUD: React.FC<HUDProps> = ({
         </div>
 
         {/* Controls Toggles */}
-        <div className="flex items-center gap-1 border-l border-[#854d0e]/40 pl-2">
+        <div className="flex items-center gap-1 border-l border-[#854d0e]/40 pl-2 flex-wrap">
           <button
             onClick={onToggleBGM}
             className={`p-1 rounded text-xs transition-colors ${
