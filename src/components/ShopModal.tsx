@@ -50,7 +50,7 @@ export const ShopModal: React.FC<ShopModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs">
-      <div className="stardew-wood-box w-full max-w-xl max-h-[90vh] flex flex-col rounded-2xl overflow-hidden shadow-2xl border-4 border-[#7d441f]">
+      <div className="dawn-wood-box w-full max-w-xl max-h-[90vh] flex flex-col rounded-2xl overflow-hidden shadow-2xl border-4 border-[#7d441f]">
         {/* Header */}
         <div className="bg-[#4a2810] text-[#fefae0] px-4 py-3 flex items-center justify-between border-b-2 border-[#7d441f]">
           <div className="flex items-center gap-2">

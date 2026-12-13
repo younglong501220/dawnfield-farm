@@ -419,7 +419,7 @@ export const FarmCanvas: React.FC<FarmCanvasProps> = ({
       ctx.fillRect(hx, hy + 45, hw, 2);
       ctx.fillRect(hx, hy + 70, hw, 2);
 
-      // Red Stardew Valley Gable Roof
+      // Red gable roof
       ctx.fillStyle = season === 'fall' ? '#9f1239' : '#b91c1c';
       ctx.beginPath();
       ctx.moveTo(hx - 12, hy + 25);

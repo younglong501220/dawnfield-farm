@@ -11,7 +11,7 @@ export const GuideModal: React.FC<GuideModalProps> = ({ isOpen, onClose }) => {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-xs select-none">
-      <div className="stardew-wood-box w-full max-w-lg max-h-[85vh] rounded-2xl overflow-hidden border-4 border-[#7d441f] shadow-2xl flex flex-col">
+      <div className="dawn-wood-box w-full max-w-lg max-h-[85vh] rounded-2xl overflow-hidden border-4 border-[#7d441f] shadow-2xl flex flex-col">
         {/* Header */}
         <div className="bg-[#4a2810] text-[#fefae0] px-4 py-3 flex items-center justify-between border-b-2 border-[#7d441f]">
           <div className="flex items-center gap-2">

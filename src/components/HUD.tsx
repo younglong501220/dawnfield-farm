@@ -63,7 +63,7 @@ export const HUD: React.FC<HUDProps> = ({
   return (
     <div className="w-full max-w-[800px] mb-2 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-2 text-sm">
       {/* Top Info Bar: Calendar & Time */}
-      <div className="stardew-wood-box px-3 py-2 rounded-lg flex items-center justify-between gap-4">
+      <div className="dawn-wood-box px-3 py-2 rounded-lg flex items-center justify-between gap-4">
         {/* Date & Season */}
         <div className="flex items-center gap-2">
           <button
@@ -90,7 +90,7 @@ export const HUD: React.FC<HUDProps> = ({
       </div>
 
       {/* Stats Bar: Energy, Water & Gold */}
-      <div className="stardew-wood-box px-3 py-2 rounded-lg flex items-center justify-between md:justify-end gap-3 flex-1">
+      <div className="dawn-wood-box px-3 py-2 rounded-lg flex items-center justify-between md:justify-end gap-3 flex-1">
         {/* Energy Meter */}
         <div className="flex items-center gap-1.5">
           <span className="text-amber-800 font-bold text-xs" title="體力">⚡</span>

@@ -32,7 +32,7 @@ import { GuideModal } from './components/GuideModal';
 import { MobileControls } from './components/MobileControls';
 
 // Import generated visual assets with safe zero-broken-image fallbacks
-import bannerImg from './assets/images/stardew_farm_banner_1791209498535.jpg';
+import bannerImg from './assets/images/dawnfield_farm_banner.jpg';
 import farmerImg from './assets/images/farmer_portrait_1791209510531.jpg';
 
 const SAVE_KEY = 'stardew_mini_save_v1';
@@ -1180,7 +1180,7 @@ export default function App() {
 
   // Restart / Reset game
   const handleResetGame = () => {
-    if (window.confirm('確定要重新開始全新的星露谷農場嗎？所有進度將重置。')) {
+    if (window.confirm('確定要重新開始全新的晨光農場嗎？所有進度將重置。')) {
       localStorage.removeItem(SAVE_KEY);
       setDay(1);
       setSeason('spring');
@@ -1228,9 +1228,9 @@ export default function App() {
           </div>
           <div>
             <h1 className="font-bold text-base md:text-lg text-[#f7d070] tracking-wide flex items-center gap-1.5 drop-shadow-xs">
-              <span>🌾 迷你星露谷</span>
+              <span>🌾 晨光小農場</span>
               <span className="text-xs font-normal text-[#faedcd]/70 hidden sm:inline">
-                Stardew Valley Mini
+                Dawnfield Farm
               </span>
             </h1>
           </div>
@@ -1308,7 +1308,7 @@ export default function App() {
           toolActionEffect={toolEffect}
         />
 
-        {/* Stardew Style Hotbar Toolbar */}
+        {/* Hotbar Toolbar */}
         <Toolbar
           inventory={player.inventory}
           selectedIndex={player.selectedSlotIndex}

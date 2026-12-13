@@ -19,7 +19,7 @@ export const Toolbar: React.FC<ToolbarProps> = ({
   return (
     <div className="w-full max-w-[800px] mt-2 flex flex-col items-center">
       {/* Hotbar Slots */}
-      <div className="stardew-wood-box p-2 rounded-xl flex items-center justify-center gap-1.5 overflow-x-auto max-w-full">
+      <div className="dawn-wood-box p-2 rounded-xl flex items-center justify-center gap-1.5 overflow-x-auto max-w-full">
         {inventory.map((item, idx) => {
           const isActive = idx === selectedIndex;
           const isEdible = item.energyRestore && item.count > 0;
@@ -28,7 +28,7 @@ export const Toolbar: React.FC<ToolbarProps> = ({
             <button
               key={`${item.id}-${idx}`}
               onClick={() => onSelectSlot(idx)}
-              className={`stardew-slot-btn relative w-12 h-14 md:w-14 md:h-16 rounded-lg flex flex-col items-center justify-between p-1 cursor-pointer select-none ${
+              className={`dawn-slot-btn relative w-12 h-14 md:w-14 md:h-16 rounded-lg flex flex-col items-center justify-between p-1 cursor-pointer select-none ${
                 isActive ? 'active' : ''
               }`}
               title={`${item.name} ${item.count > 1 ? `(數量: ${item.count})` : ''}`}

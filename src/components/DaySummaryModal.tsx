@@ -23,7 +23,7 @@ export const DaySummaryModal: React.FC<DaySummaryModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-xs select-none">
-      <div className="stardew-wood-box w-full max-w-md rounded-2xl overflow-hidden border-4 border-[#7d441f] shadow-2xl p-5 flex flex-col items-center">
+      <div className="dawn-wood-box w-full max-w-md rounded-2xl overflow-hidden border-4 border-[#7d441f] shadow-2xl p-5 flex flex-col items-center">
         {/* Header Ribbon */}
         <div className="text-center pb-3 border-b-2 border-[#7d441f] w-full">
           <div className="inline-block px-3 py-0.5 rounded-full text-xs font-bold text-white mb-1 shadow-sm" style={{ backgroundColor: seasonInfo.color }}>

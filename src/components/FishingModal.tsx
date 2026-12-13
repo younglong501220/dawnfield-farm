@@ -170,7 +170,7 @@ export const FishingModal: React.FC<FishingModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-xs select-none">
-      <div className="stardew-wood-box w-full max-w-sm rounded-2xl overflow-hidden border-4 border-[#7d441f] p-4 flex flex-col items-center">
+      <div className="dawn-wood-box w-full max-w-sm rounded-2xl overflow-hidden border-4 border-[#7d441f] p-4 flex flex-col items-center">
         {/* Title */}
         <div className="w-full flex items-center justify-between pb-2 mb-2 border-b-2 border-[#7d441f]">
           <div className="flex items-center gap-2">
