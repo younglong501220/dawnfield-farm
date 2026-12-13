@@ -32,8 +32,8 @@ import { GuideModal } from './components/GuideModal';
 import { MobileControls } from './components/MobileControls';
 
 // Import generated visual assets with safe zero-broken-image fallbacks
-import bannerImg from './assets/images/dawnfield_farm_banner.jpg';
-import farmerImg from './assets/images/farmer_portrait_1791209510531.jpg';
+import bannerImg from './assets/images/dawnfield_farm_banner.webp';
+import farmerImg from './assets/images/farmer_portrait_1791209510531.webp';
 
 const SAVE_KEY = 'stardew_mini_save_v1';
 
